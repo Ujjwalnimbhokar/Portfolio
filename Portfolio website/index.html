@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Loading...</title>
+  <meta name="description" content="A futuristic developer portfolio." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+
+  <!-- Boxicons for icons -->
+  <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ================= LOADING SCREEN ================= -->
+  <div class="loader" id="loader">
+    <div class="loader-content">
+      <div class="loader-ring"></div>
+      <div class="loader-text">
+        <span>I</span><span>N</span><span>I</span><span>T</span>
+        <span>I</span><span>A</span><span>L</span><span>I</span>
+        <span>Z</span><span>I</span><span>N</span><span>G</span>
+      </div>
+      <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- ================= CUSTOM CURSOR ================= -->
+  <div class="cursor-dot"  id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ================= PARTICLE CANVAS (HERO BG) ================= -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ================= NAVIGATION ================= -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo">
+      <span class="logo-bracket">&lt;</span>
+      <span class="logo-text" id="navLogoText">Dev</span>
+      <span class="logo-bracket">/&gt;</span>
+    </a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home"        class="nav-link active">Home</a></li>
+      <li><a href="#about"       class="nav-link">About</a></li>
+      <li><a href="#skills"      class="nav-link">Skills</a></li>
+      <li><a href="#experience"  class="nav-link">Experience</a></li>
+      <li><a href="#projects"    class="nav-link">Projects</a></li>
+      <li><a href="#education"   class="nav-link">Education</a></li>
+      <li><a href="#contact"     class="nav-link">Contact</a></li>
+    </ul>
+
+    <a href="#" id="navResumeBtn" class="nav-resume" download>
+      <i class="bx bxs-download"></i> Resume
+    </a>
+
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ================= HERO / HOME ================= -->
+  <section id="home" class="hero">
+    <div class="hero-grid"></div>
+
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        <span id="heroAvailability">Available for opportunities</span>
+      </div>
+
+      <h1 class="hero-title">
+        <span class="hero-greet">Hello, I'm</span>
+        <span class="hero-name glitch" id="heroName" data-text="Your Name">Your Name</span>
+      </h1>
+
+      <h2 class="hero-role">
+        <span class="hero-role-static">a&nbsp;</span>
+        <span class="hero-role-typed" id="heroTyped"></span>
+        <span class="hero-cursor">|</span>
+      </h2>
+
+      <p class="hero-tagline" id="heroTagline">Tagline</p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <i class="bx bx-right-arrow-alt"></i>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Get In Touch</span>
+          <i class="bx bx-message-dots"></i>
+        </a>
+      </div>
+
+      <div class="hero-socials" id="heroSocials"></div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+
+    <!-- Floating decorative shapes -->
+    <div class="float-shape shape-1"></div>
+    <div class="float-shape shape-2"></div>
+    <div class="float-shape shape-3"></div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about" class="section">
+    <div class="section-header reveal">
+      <span class="section-num">01</span>
+      <h2 class="section-title">About <span class="grad">Me</span></h2>
+      <span class="section-line"></span>
+    </div>
+
+    <div class="about-wrap">
+      <div class="about-photo reveal">
+        <div class="about-photo-frame">
+          <img id="aboutPhoto" src="" alt="Profile" />
+          <div class="about-photo-glow"></div>
+        </div>
+        <div class="about-photo-deco"></div>
+      </div>
+
+      <div class="about-info reveal">
+        <p id="aboutBio1"  class="about-bio"></p>
+        <p id="aboutBio2"  class="about-bio"></p>
+
+        <ul class="about-meta" id="aboutMeta"></ul>
+
+        <div class="about-actions">
+          <a href="#" id="aboutResumeBtn" class="btn btn-primary" download>
+            <i class="bx bxs-file-pdf"></i>
+            <span>Download Resume</span>
+          </a>
+          <a href="#contact" class="btn btn-ghost">
+            <i class="bx bx-mail-send"></i>
+            <span>Contact Me</span>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats" id="stats"></div>
+  </section>
+
+  <!-- ================= SKILLS ================= -->
+  <section id="skills" class="section">
+    <div class="section-header reveal">
+      <span class="section-num">02</span>
+      <h2 class="section-title">My <span class="grad">Skills</span></h2>
+      <span class="section-line"></span>
+    </div>
+
+    <div class="skills-grid" id="skillsGrid"></div>
+  </section>
+
+  <!-- ================= EXPERIENCE ================= -->
+  <section id="experience" class="section">
+    <div class="section-header reveal">
+      <span class="section-num">03</span>
+      <h2 class="section-title">Work <span class="grad">Experience</span></h2>
+      <span class="section-line"></span>
+    </div>
+
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <!-- ================= PROJECTS ================= -->
+  <section id="projects" class="section">
+    <div class="section-header reveal">
+      <span class="section-num">04</span>
+      <h2 class="section-title">Featured <span class="grad">Projects</span></h2>
+      <span class="section-line"></span>
+    </div>
+
+    <div class="projects-grid" id="projectsGrid"></div>
+  </section>
+
+  <!-- ================= EDUCATION & CERTS ================= -->
+  <section id="education" class="section">
+    <div class="section-header reveal">
+      <span class="section-num">05</span>
+      <h2 class="section-title">Education &amp; <span class="grad">Certifications</span></h2>
+      <span class="section-line"></span>
+    </div>
+
+    <div class="edu-wrap">
+      <div class="edu-block reveal">
+        <h3 class="edu-block-title"><i class="bx bxs-graduation"></i> Education</h3>
+        <div class="edu-list" id="educationList"></div>
+      </div>
+
+      <div class="edu-block reveal">
+        <h3 class="edu-block-title"><i class="bx bxs-certification"></i> Certifications</h3>
+        <div class="cert-list" id="certList"></div>
+      </div>
+    </div>
+
+    <div class="achievements reveal">
+      <h3 class="edu-block-title"><i class="bx bxs-trophy"></i> Achievements</h3>
+      <ul class="achv-list" id="achvList"></ul>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS ================= -->
+  <section id="testimonials" class="section">
+    <div class="section-header reveal">
+      <span class="section-num">06</span>
+      <h2 class="section-title">What People <span class="grad">Say</span></h2>
+      <span class="section-line"></span>
+    </div>
+
+    <div class="testi-grid" id="testiGrid"></div>
+  </section>
+
+  <!-- ================= CONTACT ================= -->
+  <section id="contact" class="section">
+    <div class="section-header reveal">
+      <span class="section-num">07</span>
+      <h2 class="section-title">Let's <span class="grad">Connect</span></h2>
+      <span class="section-line"></span>
+    </div>
+
+    <div class="contact-wrap">
+      <div class="contact-info reveal">
+        <h3>Get in Touch</h3>
+        <p>Have a project in mind, or just want to say hi? My inbox is always open. I'll do my best to get back to you!</p>
+
+        <ul class="contact-list" id="contactList"></ul>
+
+        <div class="contact-socials" id="contactSocials"></div>
+      </div>
+
+      <form class="contact-form reveal" id="contactForm">
+        <div class="form-row">
+          <input type="text" name="name" placeholder=" " required />
+          <label>Your Name</label>
+          <span class="form-line"></span>
+        </div>
+        <div class="form-row">
+          <input type="email" name="email" placeholder=" " required />
+          <label>Your Email</label>
+          <span class="form-line"></span>
+        </div>
+        <div class="form-row">
+          <input type="text" name="subject" placeholder=" " required />
+          <label>Subject</label>
+          <span class="form-line"></span>
+        </div>
+        <div class="form-row">
+          <textarea name="message" rows="5" placeholder=" " required></textarea>
+          <label>Your Message</label>
+          <span class="form-line"></span>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">
+          <span>Send Message</span>
+          <i class="bx bx-send"></i>
+        </button>
+        <p class="form-status" id="formStatus"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-bracket">&lt;</span>
+        <span id="footerName">Dev</span>
+        <span class="logo-bracket">/&gt;</span>
+      </div>
+      <p>&copy; <span id="copyYear"></span> <span id="footerNameFull">Your Name</span>. Crafted with <i class="bx bxs-heart"></i> and lots of coffee.</p>
+      <div class="footer-socials" id="footerSocials"></div>
+    </div>
+    <a href="#home" class="back-top" aria-label="Back to top">
+      <i class="bx bx-up-arrow-alt"></i>
+    </a>
+  </footer>
+
+  <!-- ================= SCRIPTS ================= -->
+  <script src="js/config.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

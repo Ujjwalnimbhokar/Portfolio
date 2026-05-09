@@ -1,0 +1,10 @@
+PUT YOUR RESUME PDF IN THIS FOLDER
+====================================
+
+1. Drop your resume PDF here (e.g. resume.pdf, MyResume.pdf)
+2. Open  js/config.js
+3. Find the line:    resume: "assets/resume/resume.pdf",
+4. Change "resume.pdf" to your file name.
+
+The "Download Resume" buttons in the navbar and About section
+will automatically link to your file.

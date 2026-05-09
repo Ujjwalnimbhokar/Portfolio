@@ -1,0 +1,12 @@
+PUT YOUR PROFILE PHOTO IN THIS FOLDER
+======================================
+
+1. Drop your photo file here (e.g. profile.jpg, profile.png)
+2. Open  js/config.js
+3. Find the line:    photo: "assets/images/profile.jpg",
+4. Change "profile.jpg" to your file name.
+
+TIP: A square or portrait image (e.g. 800x800 or 800x1000) works best.
+
+If no photo is found, the site will automatically show your initials
+on a beautiful gradient — so it still looks great!

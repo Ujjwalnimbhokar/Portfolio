@@ -1,0 +1,15 @@
+PUT YOUR PROJECT SCREENSHOTS IN THIS FOLDER
+=============================================
+
+For each project, save a thumbnail image here, e.g.:
+  - project1.jpg
+  - project2.png
+  - my-cool-app.jpg
+
+Then update  js/config.js  in the  projects: [...]  section
+and change the  image: "..."  field for each project.
+
+If an image is missing, a stylish placeholder is shown
+automatically — your site will never look broken.
+
+RECOMMENDED IMAGE SIZE: 1200 x 800 (3:2 aspect ratio)
